@@ -1,0 +1,263 @@
+.button,
+.text-button,
+.filter-tabs button,
+.floating-action,
+.catalogue-card-footer button {
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.3s ease;
+}
+.button:active,
+.catalogue-card-footer button:active {
+  translate: 0 1px;
+}
+.nav-links a {
+  position: relative;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -7px;
+  height: 1px;
+  background: var(--gold-dark);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+.nav-links a:hover::after,
+.nav-links a:focus-visible::after {
+  transform: scaleX(1);
+}
+.catalogue-card {
+  transition:
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+.catalogue-card:hover {
+  transform: none;
+}
+.mobile-menu-dialog[open],
+.mobile-menu-panel,
+.enquiry-dialog[open],
+.dialog-inner {
+  animation: none;
+}
+.motion-faq-answer {
+  overflow: hidden;
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+.enquiry-dialog::backdrop,
+.mobile-menu-dialog::backdrop {
+  transition: background-color 0.2s ease;
+}
+.dialog-inner input,
+.dialog-inner textarea {
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.dialog-inner input:focus,
+.dialog-inner textarea:focus {
+  background: #fff;
+  box-shadow: 0 0 0 4px #d8b77914;
+}
+.filter-tabs button {
+  position: relative;
+  isolation: isolate;
+}
+.filter-tabs .filter-active-surface {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: #102039;
+  box-shadow: 0 3px 8px #1020391a;
+}
+.product-section .filter-tabs button.active {
+  background: transparent;
+  box-shadow: none;
+}
+.motion-faq-answer[aria-hidden='true'] {
+  pointer-events: none;
+}
+.motion-progress {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #957040, #e4cca0);
+  transform-origin: left;
+  z-index: 100;
+  pointer-events: none;
+}
+.site-header {
+  transition:
+    background-color 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+.site-header[data-elevated='true'] {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 8px 30px #101c320b;
+  border-bottom-color: #e0d7c8;
+}
+.hero-atmosphere {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.hero-atmosphere > span:first-child {
+  position: absolute;
+  width: 650px;
+  height: 650px;
+  right: -100px;
+  top: -120px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #d4b58112, transparent 66%);
+}
+.hero-atmosphere > span:last-child {
+  position: absolute;
+  width: 410px;
+  height: 410px;
+  left: -280px;
+  bottom: -260px;
+  border: 1px solid #d8b77922;
+  border-radius: 50%;
+}
+.hero-grid {
+  position: relative;
+}
+.pointer-glow {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  opacity: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  transition: opacity 0.3s ease;
+}
+.catalogue-card,
+.premium-service-card {
+  position: relative;
+  isolation: isolate;
+}
+@media (hover: hover) and (pointer: fine) {
+  .catalogue-card:hover > .pointer-glow,
+  .premium-service-card:hover > .pointer-glow {
+    opacity: 1;
+  }
+}
+.premium-service-card {
+  overflow: hidden;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #1f304b, #15233a);
+  box-shadow: 0 10px 30px #0000000d;
+  transition:
+    background-color 0.3s,
+    border-color 0.3s,
+    box-shadow 0.3s;
+}
+.premium-service-card:hover {
+  box-shadow: 0 20px 40px #0003;
+  border-color: #bea06c;
+}
+.premium-service-card .service-icon {
+  border-radius: 14px;
+  background: linear-gradient(145deg, #d8b77919, #d8b77903);
+}
+.service-card-index {
+  position: absolute;
+  top: 26px;
+  right: 23px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #bba882;
+  opacity: 0.65;
+}
+.premium-service-card .service-detail-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.premium-service-card .service-detail-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  cursor: pointer;
+}
+.premium-service-card button {
+  position: relative;
+  z-index: 4;
+}
+.premium-service-card:has(.service-detail-link:focus-visible) {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+.premium-service-card .service-detail-link > span {
+  color: #d8b779;
+  transition: translate 0.25s ease;
+}
+.premium-service-card .service-detail-link:hover > span {
+  translate: 2px -2px;
+}
+.button {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.button::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  pointer-events: none;
+  background: linear-gradient(
+    110deg,
+    transparent 25%,
+    #ffffff20 48%,
+    transparent 70%
+  );
+  transform: translateX(-130%);
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (hover: hover) and (pointer: fine) {
+  .button:hover::before {
+    transform: translateX(130%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .button:active,
+  .catalogue-card-footer button:active {
+    translate: none;
+  }
+  .motion-progress {
+    display: none;
+  }
+  .pointer-glow,
+  .hero-atmosphere {
+    display: none;
+  }
+  .button::before {
+    content: none;
+  }
+}

@@ -1,0 +1,14 @@
+# Apache static hosting: upload all of dist/, including this hidden file.
+DirectoryIndex index.html
+Options -Indexes -MultiViews
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Private build metadata must not be served publicly.
+  RewriteRule (^|/)\. - [F,L]
+  # Serve the generated page for a direct URL or refresh without a trailing slash.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME}/index.html -f
+  RewriteRule ^(.+?)/?$ $1/index.html [L]
+</IfModule>
