@@ -37,7 +37,7 @@ npm.cmd start
 
 The product catalogue uses clearly marked illustrative models. Replace the `products` data in `src/data/catalogue.js` with the actual inventory and verified specifications. The supplied phone, email and Khora Bisal, Jaipur address are configured in `src/business.js`. Confirm additional service areas and prices before launch. WhatsApp uses the supplied contact number; postcode and business hours remain unset until provided.
 
-All enquiry forms post to `https://api.dhanlaxmiro.services/api/enquiries`. The public `VITE_API_URL` variable overrides the backend origin; set it to `http://localhost:3001` to test against a local backend. Restart Vite or rebuild after changing it. The backend validates the details and sends email to dhanlaxmiroo@gmail.com using Gmail SMTP. Success is displayed only after SMTP accepts the email. An enquiry does not confirm an appointment. Direct call links use +917742612442.
+Production enquiry forms post to `https://api.dhanlaxmiro.services/api/enquiries`. In local development, forms post to `/api/enquiries` and Vite proxies to that same live API without forwarding the local Origin header. Production still requires the updated CORS backend to be deployed. The public `VITE_API_URL` variable overrides the backend origin; set it to `http://localhost:3001` to test against a local backend. Restart Vite or rebuild after changing it. The backend validates the details and sends email to dhanlaxmiroo@gmail.com using Gmail SMTP. Success is displayed only after SMTP accepts the email. An enquiry does not confirm an appointment. Direct call links use +917742612442.
 
 For static hosting, upload the complete `dist/` directory so every generated route has its own `index.html`. Apache hosts also need the included `.htaccess` and `AllowOverride` enabled. Nginx configuration in `../deploy/nginx.conf` resolves direct page URLs and refreshes to their generated HTML. Unknown URLs retain the custom 404 page.
 
@@ -104,4 +104,5 @@ Page navigation polish: `src/motion/usePageTransitions.js` adds a short fade bef
 
 Framer Motion features now load from a separate chunk after hydration. The latest production build main JavaScript is about 127 KB gzipped, compared with about 146 KB before feature splitting; the separate animation-feature chunk is about 21 KB gzipped. This is a bundle measurement, not a measured production speed or Core Web Vitals score. Deploy the complete assets directory atomically to keep dynamic chunk URLs available.
 #   d h a n l a x m i R o - f r o n t e n d  
+ #   d h a n l a x m i R o - f r o n t e n d  
  
