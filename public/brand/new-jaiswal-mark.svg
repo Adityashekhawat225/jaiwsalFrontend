@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">New Jaiswal Technology water drop</title>
+  <defs>
+    <linearGradient id="badge" x1="20" y1="15" x2="140" y2="145" gradientUnits="userSpaceOnUse"><stop stop-color="#15545a"/><stop offset="1" stop-color="#101819"/></linearGradient>
+    <linearGradient id="drop" x1="48" y1="28" x2="111" y2="123" gradientUnits="userSpaceOnUse"><stop stop-color="#effdfc"/><stop offset="1" stop-color="#0aa5a7"/></linearGradient>
+  </defs>
+  <circle cx="80" cy="80" r="72" fill="url(#badge)"/><circle cx="80" cy="80" r="65" fill="none" stroke="#e94491" stroke-opacity=".72" stroke-width="1.5"/>
+  <path d="M80 24C68 44 47 67 47 90a33 33 0 0 0 66 0c0-23-21-46-33-66Z" fill="url(#drop)"/>
+  <path d="M57 94c7 7 15 10 23 10 9 0 17-3 23-10M64 112c5 4 10 6 16 6" fill="none" stroke="#fffefa" stroke-linecap="round" stroke-width="5"/>
+  <path d="M101 58h13m-13 0 7 10m-7-10 7-10" fill="none" stroke="#f4a0c3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <circle cx="117" cy="58" r="3" fill="#f4a0c3"/><circle cx="109" cy="42" r="2.5" fill="#f4a0c3"/><circle cx="109" cy="74" r="2.5" fill="#f4a0c3"/>
+</svg>

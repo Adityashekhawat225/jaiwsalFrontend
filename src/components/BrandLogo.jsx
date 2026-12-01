@@ -1,14 +1,14 @@
-import logo from '../assets/Dhanlaxmi Ro-logo.png'
+import { business } from '../business.js'
 
 export default function BrandLogo() {
   return (
-    <a className="brand brand-identity" href="/" aria-label="Dhanlaxmi RO home">
+    <a className="brand brand-identity" href="/" aria-label={`${business.name} home`}>
       <img
         className="brand-logo"
-        src={logo}
-        alt="Dhanlaxmi RO Sale & Service"
-        width="1698"
-        height="926"
+        src="/brand/new-jaiswal-technology.svg"
+        alt="New Jaiswal Technology"
+        width="690"
+        height="160"
         decoding="async"
       />
     </a>

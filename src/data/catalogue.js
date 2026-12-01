@@ -9,9 +9,9 @@ export const products = [
     description:
       'Discuss household usage, water quality and kitchen space before choosing a domestic purifier.',
     features: ['Compact design', 'Everyday convenience'],
-    image: 'domestic-ro',
+    image: '/images/new-jaiswal/purifier-1',
     number: '01',
-    alt: 'Illustrative white domestic RO water purifier with a transparent storage tank for home use',
+    alt: 'RO water purifier model from New Jaiswal Technology',
   },
   {
     id: 'premium',
@@ -23,9 +23,9 @@ export const products = [
     description:
       'Compare available designs, maintenance requirements and warranty terms for your home.',
     features: ['Refined finish', 'Space-conscious design'],
-    image: 'premium-home-ro',
+    image: '/images/new-jaiswal/purifier-2',
     number: '02',
-    alt: 'Illustrative premium navy and white wall-mounted RO purifier for a home kitchen',
+    alt: 'Digital water purifier model from New Jaiswal Technology',
   },
   {
     id: 'commercial',
@@ -37,9 +37,9 @@ export const products = [
     description:
       'Plan a workplace water solution around daily demand, available space and installation needs.',
     features: ['Needs-based selection', 'Installation planning'],
-    image: 'commercial-ro',
+    image: '/images/new-jaiswal/purifier-3',
     number: '03',
-    alt: 'Illustrative compact stainless steel commercial RO filtration system for an office or cafe',
+    alt: 'Water purifier model from New Jaiswal Technology',
   },
 ]
 export const services = [

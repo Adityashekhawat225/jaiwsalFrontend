@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
 import useAnimatedDialog from '../motion/useAnimatedDialog.js'
-import { enquiryUrl } from '../api.js'
+import { whatsappHref, business } from '../business.js'
 
 export default function useEnquiry() {
   const [enquiry, setEnquiry] = useState(null)
@@ -18,17 +18,6 @@ export default function useEnquiry() {
     setEnquiry(subject)
   }
 
-  useEffect(() => {
-    if (!saved || !enquiry) return
-
-    const redirectTimer = window.setTimeout(() => {
-      dialogRef.current?.close()
-      window.location.assign('/')
-    }, 3000)
-
-    return () => window.clearTimeout(redirectTimer)
-  }, [saved, enquiry])
-
   function closeEnquiry() {
     if (sending) return
     setEnquiry(null)
@@ -41,52 +30,35 @@ export default function useEnquiry() {
       setError('Please enter a valid 10-digit Indian mobile number.')
       return
     }
-    setSending(true)
     setError('')
-    try {
-      const record = {
-        ...values,
-        subject: enquiry,
-        createdAt: new Date().toISOString(),
-      }
-      const response = await fetch(enquiryUrl, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(record),
-        signal: AbortSignal.timeout(60000),
-      })
-      const result = await response.json().catch(() => null)
-      if (!response.ok)
-        throw new Error(
-          result?.error ||
-            'We could not send your enquiry. Please try again or call us.',
-        )
-      setDraft(record)
-      setSaved(true)
-      setError('')
-    } catch (failure) {
-      setError(
-        failure instanceof TypeError || failure.name === 'TimeoutError'
-          ? 'Unable to confirm delivery. Please check your connection or call us before retrying.'
-          : failure.message,
-      )
-    } finally {
-      setSending(false)
-    }
+    const record = { ...values, subject: enquiry, createdAt: new Date().toISOString() }
+    const message = [
+      `Hello ${business.name},`,
+      '',
+      `Enquiry: ${record.subject}`,
+      `Name: ${record.name}`,
+      `Mobile: ${record.phone}`,
+      `Complete address: ${record.area}`,
+      `Details: ${record.message || 'Not provided'}`,
+    ].join('\n')
+    const whatsappUrl = `${whatsappHref}?text=${encodeURIComponent(message)}`
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer')
+    setDraft(record)
+    setSaved(true)
   }
   function downloadEnquiry() {
     const record = draft
     if (!record) return
     const file = new Blob(
       [
-        `Dhanlaxmi RO — Enquiry\n\nService: ${record.subject}\nName: ${record.name}\nPhone: ${record.phone}\nComplete address: ${record.area}\nDetails: ${record.message || 'Not provided'}\n`,
+        `New Jaiswal Technology — Enquiry\n\nService: ${record.subject}\nName: ${record.name}\nPhone: ${record.phone}\nComplete address: ${record.area}\nDetails: ${record.message || 'Not provided'}\n`,
       ],
       { type: 'text/plain;charset=utf-8' },
     )
     const url = URL.createObjectURL(file)
     const link = document.createElement('a')
     link.href = url
-    link.download = 'dhanlaxmi-ro-enquiry.txt'
+    link.download = 'new-jaiswal-technology-enquiry.txt'
     link.click()
     URL.revokeObjectURL(url)
   }

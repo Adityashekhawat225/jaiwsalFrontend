@@ -7,10 +7,11 @@ export default function FloatingContactActions() {
   const reducedMotion = useReducedMotion()
   const interaction = {
     initial: false,
-    whileHover: reducedMotion ? undefined : { x: -4, scale: 1.015 },
+    whileHover: reducedMotion ? undefined : { y: -3, scale: 1.025 },
     whileTap: reducedMotion ? undefined : { scale: 0.97 },
     transition: { type: 'spring', stiffness: 350, damping: 25 },
   }
+
   return (
     <nav className="floating-actions contact-dock" aria-label="Quick contact">
       <m.a
@@ -19,35 +20,19 @@ export default function FloatingContactActions() {
         href={whatsappHref}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Chat with Dhanlaxmi RO on WhatsApp"
+        aria-label="Chat with New Jaiswal Technology on WhatsApp"
       >
-        <span className="contact-shortcut-icon">
-          <Icon name="whatsapp" size={23} />
-        </span>
-        <span className="contact-shortcut-copy">
-          <small>LET’S TALK</small>
-          <strong>WhatsApp</strong>
-        </span>
-        <span className="contact-shortcut-arrow" aria-hidden="true">
-          ↗
-        </span>
+        <Icon name="whatsapp" size={23} />
+        <span>WhatsApp</span>
       </m.a>
       <m.a
         {...interaction}
         className="floating-action floating-call contact-shortcut contact-shortcut--call"
         href={phoneHref}
-        aria-label={`Call Dhanlaxmi RO at ${phoneLabel}`}
+        aria-label={`Call New Jaiswal Technology at ${phoneLabel}`}
       >
-        <span className="contact-shortcut-icon">
-          <Icon name="phone" size={21} />
-        </span>
-        <span className="contact-shortcut-copy">
-          <small>PERSONAL ASSISTANCE</small>
-          <strong>Call Now</strong>
-        </span>
-        <span className="contact-shortcut-arrow" aria-hidden="true">
-          ↗
-        </span>
+        <Icon name="phone" size={21} />
+        <span>Call Now</span>
       </m.a>
     </nav>
   )

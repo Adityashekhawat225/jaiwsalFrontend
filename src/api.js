@@ -3,6 +3,6 @@
 // Production browsers call the API directly and require its CORS configuration.
 const apiOrigin = import.meta.env.DEV
   ? ''
-  : (import.meta.env.VITE_API_URL || 'https://api.dhanlaxmiro.services').replace(/\/+$/, '')
+  : (import.meta.env.VITE_API_URL || 'https://api.newjaiswalro.services').replace(/\/+$/, '')
 
 export const enquiryUrl = `${apiOrigin}/api/enquiries`

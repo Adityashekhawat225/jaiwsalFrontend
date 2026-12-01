@@ -19,9 +19,8 @@ export default function ProductsSection({ onEnquiry }) {
             </h2>
           </div>
           <p>
-            Compare your water source, usage and space requirements.
-            <br className="desktop-break" /> Confirm the right model, price and
-            installation scope before buying.
+            Explore home and commercial purifier options with New Jaiswal Technology.
+            <br className="desktop-break" /> Ask us about installation, servicing and replacement parts.
           </p>
         </div>
         <div className="product-toolbar">

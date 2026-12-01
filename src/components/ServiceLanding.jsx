@@ -18,7 +18,7 @@ export default function ServiceLanding({ page, onEnquiry }) {
             <a className="service-detail-back" href="/services/">All services</a>
             <div className="service-detail-grid">
               <div className="service-detail-visual">
-                <img src="/images/purifier-hero-640.webp" alt="Water purifier illustration" width="640" height="640" />
+                <img src="/images/new-jaiswal/hero-640.webp" alt="RO water purifier service in Jaipur" width="640" height="427" />
                 <span>{plan.tag}</span>
               </div>
               <div className="service-detail-copy">
@@ -106,7 +106,7 @@ export default function ServiceLanding({ page, onEnquiry }) {
                 ))}
             </nav>
             <a className="detail-contact" href="/contact/">
-              Contact Dhanlaxmi RO
+              Contact New Jaiswal Technology
             </a>
           </aside>
         </div>
@@ -118,7 +118,7 @@ export default function ServiceLanding({ page, onEnquiry }) {
 function BusinessContact() {
   return (
     <section className="business-contact">
-      <h2>Dhanlaxmi RO · Jaipur</h2>
+      <h2>New Jaiswal Technology · Jaipur</h2>
       <ContactDetails />
     </section>
   )

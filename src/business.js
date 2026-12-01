@@ -1,14 +1,14 @@
 // Public business details supplied by the owner; environment values may override them.
 export const business = {
-  name: 'Dhanlaxmi RO',
+  name: 'New Jaiswal Technology',
   city: 'Jaipur',
   region: 'Rajasthan',
   country: 'IN',
-  siteUrl: import.meta.env.VITE_SITE_URL || 'https://dhanlaxmiro.services',
-  phone: import.meta.env.VITE_BUSINESS_PHONE || '+917742612442',
-  whatsapp: import.meta.env.VITE_BUSINESS_WHATSAPP || import.meta.env.VITE_BUSINESS_PHONE || '+917742612442',
-  email: import.meta.env.VITE_BUSINESS_EMAIL || 'dhanlaxmiroo@gmail.com',
-  streetAddress: import.meta.env.VITE_BUSINESS_ADDRESS || 'Gautam Nagar-8, Near Govind College, Khora Bisal',
+  siteUrl: import.meta.env.VITE_SITE_URL || 'https://www.newjaiswalro.services',
+  phone: import.meta.env.VITE_BUSINESS_PHONE || '+918233108015',
+  whatsapp: import.meta.env.VITE_BUSINESS_WHATSAPP || import.meta.env.VITE_BUSINESS_PHONE || '+918233108015',
+  email: import.meta.env.VITE_BUSINESS_EMAIL || 'info@newjaiswalro.services',
+  streetAddress: import.meta.env.VITE_BUSINESS_ADDRESS || 'Ganga Property, New Sanganer Road',
   postalCode: import.meta.env.VITE_BUSINESS_POSTCODE || '',
   mapsUrl: import.meta.env.VITE_BUSINESS_MAPS_URL || '',
 }
@@ -21,7 +21,7 @@ export const addressMapUrl = business.mapsUrl || `https://www.google.com/maps/se
 export function enquiryEmailHref(enquiry) {
   const subject = `${business.name} enquiry: ${enquiry.subject}`
   const body = [
-    'Hello Dhanlaxmi RO,', '', `Requirement: ${enquiry.subject}`,
+    `Hello ${business.name},`, '', `Requirement: ${enquiry.subject}`,
     `Name: ${enquiry.name}`, `Mobile: ${enquiry.phone}`, `Complete address: ${enquiry.area}`,
     `Details: ${enquiry.message || 'Not provided'}`, '',
     'Please contact me to confirm availability, scope and charges.',

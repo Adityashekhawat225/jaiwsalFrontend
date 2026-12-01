@@ -9,7 +9,7 @@ export default function NavigationLinks({ onNavigate }) {
       <a href="/services/" onClick={onNavigate}>Our Services</a>
       {[
         ['Water Purifiers', 'purifiers', '/purifiers'],
-        ['Why Dhanlaxmi', 'about', '/about'],
+        ['Why New Jaiswal Technology', 'about', '/about'],
       ].map(([label, id, href]) => (
         <SectionLink
           key={id}

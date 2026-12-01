@@ -12,8 +12,8 @@ export default function HomePage({ onEnquiry }) {
     <>
       <HeroSection onEnquiry={onEnquiry} />
       <BenefitsStrip />
-      <ProductsSection onEnquiry={onEnquiry} />
       <ServicesSection onEnquiry={onEnquiry} />
+      <ProductsSection onEnquiry={onEnquiry} />
       <AboutSection onEnquiry={onEnquiry} />
       <LocalServicesSection />
       <FaqSection onEnquiry={onEnquiry} />

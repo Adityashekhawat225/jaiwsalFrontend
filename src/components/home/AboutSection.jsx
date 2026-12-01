@@ -23,7 +23,7 @@ export default function AboutSection({ onEnquiry }) {
             Our focused approach.
           </h2>
           <p>
-            Dhanlaxmi RO focuses on water purifier sales, service and repair
+            New Jaiswal Technology focuses on water purifier sales, service and repair
             enquiries in Jaipur. From choosing a new unit to maintaining an
             existing system, the conversation starts with your requirements and
             a clearly agreed scope.

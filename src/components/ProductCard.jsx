@@ -22,12 +22,12 @@ export default function ProductCard({ product, onEnquiry }) {
       <PointerGlow background={glow.background} />
       <div className="catalogue-card-visual">
         <img
-          src={`/images/products/${product.image}-640.webp`}
-          srcSet={`/images/products/${product.image}-400.webp 400w, /images/products/${product.image}-640.webp 640w`}
+          src={`${product.image}-640.webp`}
+          srcSet={`${product.image}-400.webp 400w, ${product.image}-640.webp 640w`}
           sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 30vw, 400px"
           alt={product.alt}
-          width="800"
-          height="700"
+          width="640"
+          height="640"
           loading="lazy"
           decoding="async"
         />
@@ -39,7 +39,7 @@ export default function ProductCard({ product, onEnquiry }) {
           {product.number}
         </span>
         <span className="catalogue-card-caption">
-          Illustrative product visual
+            New Jaiswal RO range
         </span>
       </div>
       <div className="catalogue-card-content">

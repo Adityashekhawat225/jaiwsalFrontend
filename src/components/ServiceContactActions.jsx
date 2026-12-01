@@ -2,7 +2,7 @@ import Icon from './Icon.jsx'
 import { business, phoneHref, phoneLabel } from '../business.js'
 
 export default function ServiceContactActions({ requirement }) {
-  const whatsapp = `https://wa.me/${business.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(`Hello Dhanlaxmi RO, I would like to enquire about ${requirement}. My address in Jaipur is: `)}`
+  const whatsapp = `https://wa.me/${business.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(`Hello New Jaiswal Technology, I would like to enquire about ${requirement}. My address in Jaipur is: `)}`
 
   return (
     <div className="service-contact-actions">

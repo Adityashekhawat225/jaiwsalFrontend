@@ -22,7 +22,7 @@ export default function SiteFooter({ onEnquiry }) {
             <a href="/ro-sales-jaipur/">RO sales in Jaipur</a>
             <a href="/ro-service-jaipur/">RO service in Jaipur</a>
             <a href="/ro-repair-jaipur/">RO repair in Jaipur</a>
-            <a href="/contact/">Contact Dhanlaxmi RO</a>
+            <a href="/contact/">Contact New Jaiswal Technology</a>
           </div>
           <div className="footer-links">
             <h3>Installation & maintenance</h3>
@@ -41,12 +41,12 @@ export default function SiteFooter({ onEnquiry }) {
             </button>
           </div>
           <div className="footer-links footer-contact">
-            <h3>Contact Dhanlaxmi RO</h3>
+            <h3>Contact New Jaiswal Technology</h3>
             <ContactDetails />
           </div>
         </div>
         <div className="footer-bottom">
-          <span>© {copyrightYear} Dhanlaxmi RO. All rights reserved.</span>
+          <span>© {copyrightYear} New Jaiswal Technology. All rights reserved.</span>
           <span>Serving water purifier enquiries in Jaipur, Rajasthan.</span>
         </div>
       </div>

@@ -1,10 +1,10 @@
 import Icon from './Icon.jsx'
-import { phoneHref, phoneLabel } from '../business.js'
+import { phoneHref, phoneLabel, whatsappHref } from '../business.js'
 import { m, useReducedMotion } from 'framer-motion'
 
 export default function EnquiryDialog({ enquiry }) {
   const reducedMotion = useReducedMotion()
-  const { subject, saved, sending, error, dialogRef, close, submit, download } =
+  const { subject, saved, sending, error, draft, dialogRef, close, submit, download } =
     enquiry
 
   return (
@@ -39,14 +39,17 @@ export default function EnquiryDialog({ enquiry }) {
               <Icon name="check" size={30} />
             </span>
             <span className="eyebrow">THANK YOU FOR YOUR ENQUIRY</span>
-            <h2 id="enquiry-title">Enquiry sent successfully.</h2>
-            <p role="status">Returning to the homepage in 3 seconds...</p>
+            <h2 id="enquiry-title">Continue in WhatsApp</h2>
+            <p role="status">Your enquiry details are ready in a WhatsApp message.</p>
             <p>
-              Your enquiry has been emailed to Dhanlaxmi RO. Our team will
-              contact you using the mobile number provided. A service visit is
-              confirmed only after we agree availability and charges.
+              WhatsApp has opened with your details addressed to New Jaiswal Technology.
+              Tap Send in WhatsApp to deliver it. A service visit is confirmed only
+              after we agree availability and charges.
             </p>
             <div className="enquiry-actions">
+              <a className="button button-dark" href={`${whatsappHref}?text=${encodeURIComponent(`Hello New Jaiswal Technology,\n\nEnquiry: ${draft?.subject || ''}\nName: ${draft?.name || ''}\nMobile: ${draft?.phone || ''}\nComplete address: ${draft?.area || ''}\nDetails: ${draft?.message || 'Not provided'}`)}`} target="_blank" rel="noreferrer">
+                Open WhatsApp
+              </a>
               <a className="button button-outline" href={phoneHref}>
                 Call {phoneLabel}
               </a>
@@ -116,9 +119,9 @@ export default function EnquiryDialog({ enquiry }) {
                 />
               </label>
               <p className="form-notice">
-                Your details will be emailed to Dhanlaxmi RO so we can contact
-                you about your request. A service visit is confirmed after
-                availability and charges are agreed.
+                Send your request directly to New Jaiswal Technology on WhatsApp.
+                Your details will be pre-filled for you to review and send. A service
+                visit is confirmed after availability and charges are agreed.
               </p>
               {error && (
                 <p role="alert" className="form-error">

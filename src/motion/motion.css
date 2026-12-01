@@ -66,7 +66,7 @@ body:has(dialog[open]) {
 .dialog-inner input:focus,
 .dialog-inner textarea:focus {
   background: #fff;
-  box-shadow: 0 0 0 4px #d8b77914;
+  box-shadow: 0 0 0 4px #9c9c9c14;
 }
 .filter-tabs button {
   position: relative;
@@ -77,8 +77,8 @@ body:has(dialog[open]) {
   inset: 0;
   z-index: -1;
   border-radius: inherit;
-  background: #102039;
-  box-shadow: 0 3px 8px #1020391a;
+  background: #1d1d1d;
+  box-shadow: 0 3px 8px #1d1d1d1a;
 }
 .product-section .filter-tabs button.active {
   background: transparent;
@@ -93,7 +93,7 @@ body:has(dialog[open]) {
   right: 0;
   top: 0;
   height: 2px;
-  background: linear-gradient(90deg, #957040, #e4cca0);
+  background: linear-gradient(90deg, #6b6b6b, #c2c2c2);
   transform-origin: left;
   z-index: 100;
   pointer-events: none;
@@ -108,8 +108,8 @@ body:has(dialog[open]) {
   background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  box-shadow: 0 8px 30px #101c320b;
-  border-bottom-color: #e0d7c8;
+  box-shadow: 0 8px 30px #2222220b;
+  border-bottom-color: #d4d4d4;
 }
 .hero-atmosphere {
   position: absolute;
@@ -124,7 +124,7 @@ body:has(dialog[open]) {
   right: -100px;
   top: -120px;
   border-radius: 50%;
-  background: radial-gradient(circle, #d4b58112, transparent 66%);
+  background: radial-gradient(circle, #ababab12, transparent 66%);
 }
 .hero-atmosphere > span:last-child {
   position: absolute;
@@ -132,7 +132,7 @@ body:has(dialog[open]) {
   height: 410px;
   left: -280px;
   bottom: -260px;
-  border: 1px solid #d8b77922;
+  border: 1px solid #9c9c9c22;
   border-radius: 50%;
 }
 .hero-grid {
@@ -161,7 +161,7 @@ body:has(dialog[open]) {
 .premium-service-card {
   overflow: hidden;
   border-radius: 16px;
-  background: linear-gradient(145deg, #1f304b, #15233a);
+  background: linear-gradient(145deg, #353535, #282828);
   box-shadow: 0 10px 30px #0000000d;
   transition:
     background-color 0.3s,
@@ -170,11 +170,11 @@ body:has(dialog[open]) {
 }
 .premium-service-card:hover {
   box-shadow: 0 20px 40px #0003;
-  border-color: #bea06c;
+  border-color: #959595;
 }
 .premium-service-card .service-icon {
   border-radius: 14px;
-  background: linear-gradient(145deg, #d8b77919, #d8b77903);
+  background: linear-gradient(145deg, #9c9c9c19, #9c9c9c03);
 }
 .service-card-index {
   position: absolute;
@@ -182,7 +182,7 @@ body:has(dialog[open]) {
   right: 23px;
   font-size: 11px;
   letter-spacing: 2px;
-  color: #bba882;
+  color: #9f9f9f;
   opacity: 0.65;
 }
 .premium-service-card .service-detail-link {
@@ -206,7 +206,7 @@ body:has(dialog[open]) {
   outline-offset: 4px;
 }
 .premium-service-card .service-detail-link > span {
-  color: #d8b779;
+  color: #9c9c9c;
   transition: translate 0.25s ease;
 }
 .premium-service-card .service-detail-link:hover > span {

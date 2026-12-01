@@ -22,7 +22,7 @@ export default function HeroSection({ onEnquiry }) {
       <div className="container hero-grid">
         <div className="hero-copy">
           <span className="eyebrow">
-            <span /> DHANLAXMI RO · JAIPUR, RAJASTHAN
+            <span /> NEW JAISWAL TECHNOLOGY · JAIPUR
           </span>
           <h1>
             RO Sales, Service
@@ -31,7 +31,7 @@ export default function HeroSection({ onEnquiry }) {
           <p>
             Water purifier sales, installation and ongoing care for Jaipur homes
             and businesses. Discuss a new RO system, routine servicing, filter
-            replacement or a repair with Dhanlaxmi RO.
+            replacement or a repair with New Jaiswal Technology.
           </p>
           <div className="hero-actions">
             <SectionLink
@@ -63,10 +63,10 @@ export default function HeroSection({ onEnquiry }) {
         <div className="hero-visual">
           <m.img
             className="hero-photo"
-            src="/images/purifier-hero-960.webp"
-            srcSet="/images/purifier-hero-640.webp 640w, /images/purifier-hero-960.webp 960w, /images/purifier-hero-1536.webp 1536w"
+            src="/images/new-jaiswal/hero-960.webp"
+            srcSet="/images/new-jaiswal/hero-640.webp 640w, /images/new-jaiswal/hero-960.webp 960w, /images/new-jaiswal/hero-1536.webp 1536w"
             sizes="(max-width: 640px) 640px, 960px"
-            alt="Illustrative domestic RO water purifier for Dhanlaxmi RO sales and service in Jaipur"
+            alt="RO water purifier service by New Jaiswal Technology in Jaipur"
             width="1536"
             height="1024"
             fetchPriority="high"

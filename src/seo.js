@@ -28,7 +28,7 @@ const escapeHtml = (value) =>
   )
 export const allowIndexing = import.meta.env.VITE_ALLOW_INDEXING !== 'false'
 export const socialImagePath = (page) =>
-  `/images/social/${page.path === '/' || page.path === '/services/' || page.path === '/ro-uninstallation-jaipur/' ? 'home' : page.path.split('/').filter(Boolean).join('-')}.jpg`
+  '/images/new-jaiswal/social.jpg'
 export function getSchema(path) {
   const page = findPage(path)
   if (!page) return null
@@ -52,8 +52,8 @@ export function getSchema(path) {
     },
     ...(origin && {
       url: origin + '/',
-      logo: origin + '/brand/dhanlaxmi-ro-symbol.png',
-      image: origin + '/images/purifier-hero-1536.webp',
+      logo: origin + '/brand/new-jaiswal-technology.svg',
+      image: origin + '/images/new-jaiswal/social.jpg',
     }),
     ...(business.phone && { telephone: business.phone }),
     ...(business.email && { email: business.email }),
@@ -159,8 +159,8 @@ export function getSchema(path) {
 export function getSeoMetadata(path = '/') {
   const page = findPage(path)
   const origin = siteOrigin()
-  const title = page?.title || 'Page Not Found | Dhanlaxmi RO Jaipur'
-  const description = page?.description || 'Explore Dhanlaxmi RO water purifier sales, service and repair enquiries in Jaipur.'
+  const title = page?.title || 'Page Not Found | New Jaiswal Technology Jaipur'
+  const description = page?.description || 'Explore New Jaiswal Technology water purifier sales, service and repair enquiries in Jaipur.'
   const metadata = { title, meta: [], link: [], script: [] }
   const meta = (name, content, property = false) => metadata.meta.push({ [property ? 'property' : 'name']: name, content })
   meta('description', description)
@@ -175,7 +175,7 @@ export function getSeoMetadata(path = '/') {
   if (origin && page) {
     metadata.link.push({ rel: 'canonical', href: origin + page.path })
     const image = origin + socialImagePath(page)
-    const imageAlt = `${page.heading || 'RO Sales, Service & Repair in Jaipur'} — Dhanlaxmi RO`
+    const imageAlt = `${page.heading || 'RO Sales, Service & Repair in Jaipur'} — New Jaiswal Technology`
     for (const [name, content] of [
       ['og:url', origin + page.path], ['og:image', image], ['og:image:type', 'image/jpeg'],
       ['og:image:width', '1200'], ['og:image:height', '630'], ['og:image:alt', imageAlt],
