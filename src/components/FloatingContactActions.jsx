@@ -22,7 +22,9 @@ export default function FloatingContactActions() {
         rel="noopener noreferrer"
         aria-label="Chat with New Jaiswal Technology on WhatsApp"
       >
-        <Icon name="whatsapp" size={23} />
+        <span className="contact-shortcut-icon">
+          <Icon name="whatsapp" size={23} strokeWidth={1.9} />
+        </span>
         <span>WhatsApp</span>
       </m.a>
       <m.a
@@ -31,7 +33,9 @@ export default function FloatingContactActions() {
         href={phoneHref}
         aria-label={`Call New Jaiswal Technology at ${phoneLabel}`}
       >
-        <Icon name="phone" size={21} />
+        <span className="contact-shortcut-icon">
+          <Icon name="phone-ringing" size={21} />
+        </span>
         <span>Call Now</span>
       </m.a>
     </nav>

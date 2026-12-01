@@ -738,11 +738,65 @@ footer { background: #17191b; }
 .service-plan-actions .button { background: #17191b; border-color: #17191b; color: #fff; }
 .service-plan-actions .button:hover { background: var(--accent-teal); border-color: var(--accent-teal); }
 .service-plan-actions>a { color: var(--accent-teal); }
-.contact-dock .contact-shortcut--whatsapp { background: linear-gradient(135deg,#0aa5a7,#08777d); border-color: #7dd5d2; }
-.contact-dock .contact-shortcut--call { color: #fff; background: linear-gradient(135deg,#ee549c,#c72c75); border-color: #f6a4c8; }
 @media (max-width: 640px) {
+  .announcement {
+    height: auto;
+    gap: 6px 12px;
+    flex-wrap: wrap;
+    padding-block: 7px;
+  }
+  .announcement-right { white-space: nowrap; }
   .hero { background: #fff; }
-  .hero-visual { min-height: 330px; }
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    gap: 0;
+  }
+  .hero-copy { padding: 28px 0 12px; }
+  .hero h1 {
+    font-size: clamp(32px, 9vw, 48px);
+    letter-spacing: -.04em;
+    margin: 14px 0 16px;
+    text-wrap: balance;
+  }
+  .hero-copy > p { line-height: 1.65; }
+  .hero-actions { margin-top: 20px; }
+  .hero-actions .button {
+    flex: 1 1 auto;
+    min-height: 46px;
+    text-align: center;
+  }
+  .home-services-link {
+    max-width: 100%;
+    text-align: center;
+    white-space: normal;
+  }
+  .hero-reassurance { flex-wrap: wrap; margin-top: 12px; }
+  .hero-visual {
+    min-height: 0;
+    margin: 14px 0 24px;
+  }
+  .hero-photo {
+    position: relative;
+    inset: auto;
+    display: block;
+    height: auto;
+    border-radius: 16px;
+  }
+  .purity-card {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    width: fit-content;
+    max-width: 100%;
+    margin: -22px 12px 0;
+  }
+  .visual-caption {
+    position: static;
+    display: block;
+    margin-top: 8px;
+    text-align: right;
+  }
   .contact-inner { background: linear-gradient(145deg,#e94491 0%,#e94491 48%,#079ca4 48%,#079ca4 100%); }
 }
 @keyframes mobile-menu-enter { from { transform: translateX(100%); } to { transform: translateX(0); } }
